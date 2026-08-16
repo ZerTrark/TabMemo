@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    height: 32px;
+    width: 350px;
+
+    margin: 0;
+    padding: 5px 10px;
+
+    border: 1px solid rgb(3, 162, 3);
+}
+
+.button-section{
+    margin-top: 5px;
+}
+
+button{
+    padding: 5px 10px;
+
+    width: 110px;
+    height: 40px;
+
+    border:1px solid green;
+
+    background-color: green;
+
+    color: white;
+    
+    font-family: "Rubik", sans-serif;
+    font-size: 15px;
+}
+
+#delete-btn{
+    background-color: white;
+    color:green;
+}
+
+button:hover{
+    background-color: rgb(42, 153, 42);
+}
+
+#delete-btn:hover{
+    background-color: rgb(137, 173, 137);
+}
